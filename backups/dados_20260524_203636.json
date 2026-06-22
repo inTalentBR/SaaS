@@ -1,0 +1,109 @@
+{
+  "pessoas_etapa1": [],
+  "pessoas_etapa2": [],
+  "pessoas_etapa3": [
+    {
+      "id": 1,
+      "nome": "João Silva",
+      "idade": 28,
+      "telefone": "(11) 9999-8888",
+      "email": "joao@email.com",
+      "area": "TI",
+      "experiencia": "Python, Django, Flask\n3 anos de experiência",
+      "formacao": "Ciência da Computação",
+      "nota_exp": 8,
+      "nota_form": 9,
+      "curriculo": null,
+      "data_cadastro": "24/05/2026 18:15",
+      "favorito": false,
+      "nivel": "Pleno"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Souza",
+      "idade": 32,
+      "telefone": "(11) 7777-6666",
+      "email": "maria@email.com",
+      "area": "Marketing",
+      "experiencia": "Gestão de redes sociais, SEO\n5 anos de experiência",
+      "formacao": "Publicidade e Propaganda",
+      "nota_exp": 7,
+      "nota_form": 8,
+      "curriculo": null,
+      "data_cadastro": "24/05/2026 18:15",
+      "favorito": true,
+      "nivel": "Senior"
+    },
+    {
+      "id": 3,
+      "nome": "Roberto",
+      "idade": 35,
+      "telefone": "",
+      "email": "",
+      "area": "TI",
+      "nivel": "Senior",
+      "formacao": "Análise e desenvolvimento de sistemas",
+      "experiencia": "Python",
+      "nota_exp": 10,
+      "nota_form": 9,
+      "curriculo": null,
+      "data_cadastro": "24/05/2026 19:09",
+      "favorito": false
+    }
+  ],
+  "pessoas_recusadas": [],
+  "vagas_ativas": [
+    {
+      "id": 1,
+      "titulo": "Desenvolvedor Python Pleno",
+      "area": "TI",
+      "pre_requisitos": "Experiência com Python\nInglês intermediário",
+      "pessoa_selecionada": "Roberto -  - ",
+      "nivel": "Pleno",
+      "cliente": ""
+    },
+    {
+      "id": 2,
+      "titulo": "Coordenador de Marketing",
+      "area": "Marketing",
+      "cliente": "",
+      "nivel": "Senior",
+      "pre_requisitos": "",
+      "pessoa_selecionada": ""
+    },
+    {
+      "id": 3,
+      "titulo": "Analista Administrativo",
+      "area": "Administração",
+      "cliente": "",
+      "nivel": "Pleno",
+      "pre_requisitos": "",
+      "pessoa_selecionada": ""
+    }
+  ],
+  "vagas_finalizadas": [],
+  "vagas_arquivadas": [],
+  "entrevistas": {
+    "2026-05-24": [
+      {
+        "pessoa": "João Silva",
+        "vaga": "Desenvolvedor Python Pleno",
+        "hora": "14:00",
+        "observacao": "Entrevista técnica"
+      }
+    ],
+    "2026-05-14": [
+      {
+        "pessoa": "Maria Souza",
+        "vaga": "Desenvolvedor Python Pleno",
+        "hora": "16:30",
+        "observacao": ""
+      }
+    ],
+    "2026-05-15": [
+      {
+        "observacao_dia": "OBS"
+      }
+    ]
+  }
+}
