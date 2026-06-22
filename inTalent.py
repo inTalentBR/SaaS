@@ -1,5 +1,3 @@
-import tkinter as tk
-from tkinter import ttk, messagebox, filedialog
 import os
 import json
 import csv
@@ -8,8 +6,6 @@ import shutil
 import re
 import hashlib
 from datetime import datetime, date, timedelta
-import webbrowser
-from tkcalendar import Calendar
 import traceback
 
 # Configuração de logging
@@ -252,8 +248,8 @@ class SistemaSelecao:
     def criar_menu_principal(self):
         for widget in self.root.winfo_children():
             widget.destroy()
-        self.main_frame = ttk.Frame(self.root)
-        self.main_frame.pack(fill=tk.BOTH, expand=True, padx=20, pady=20)
+        self.main_frame = t.Frame(self.root)
+        self.main_frame.pack(fill=.BOTH, expand=True, padx=20, pady=20)
 
         top_bar = ttk.Frame(self.main_frame)
         top_bar.pack(fill=tk.X)
